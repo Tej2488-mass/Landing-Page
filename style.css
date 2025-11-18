@@ -1,0 +1,132 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  outline: 1px solid red;
+}
+
+body {
+  font-family: Roboto, sans-serif;
+  background-color: #f0f0f0;
+}
+
+.hero-section {
+  width: 100%;
+  height: 500px;
+  background-color: #1f2937;
+  color: white;
+  padding-top: 20px;
+  padding-left: 100px;
+  padding-right: 100px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+}
+.hero-section .navagation {
+  width: 90%;
+  max-width: 1200px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 40px;
+}
+.hero-section .navagation ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+.hero-section .navagation ul li {
+  cursor: pointer;
+}
+.hero-section .hero {
+  width: 90%;
+  max-width: 1200px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 60px;
+}
+.hero-section .hero .left {
+  max-width: 50%;
+}
+.hero-section .hero .left h1 {
+  width: 400px;
+  font-size: 48px;
+  margin-bottom: 10px;
+}
+.hero-section .hero .left p {
+  width: 450px;
+  font-size: 18px;
+  color: #d1d5db;
+  margin-bottom: 5 px;
+}
+.hero-section .hero .left button {
+  padding: 5px 15px;
+  font-size: 16px;
+  background-color: #3b82f6;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.hero-section .hero .right {
+  max-width: 50%;
+}
+
+.hero-section .hero .right img {
+  width: 450px;
+  height: 250px;
+  border-radius: 10px;
+}
+.features-section {
+  width: 100%;
+  color: black;
+  background-color: #f0f0f0;
+  padding: 50px 100px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+.features-section h2 {
+  font-size: 36px;
+  margin-bottom: 20px;
+}
+.features-section .features {
+  width: 90%;
+  max-width: 1200px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+.features-section .features .feature {
+  width: 20%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.features-section .features .feature img {
+  width: 100%;
+}
+
+.qoute-section {
+  width: 100%;
+  color: black;
+  background-color: gray;
+  padding: 50px 100px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: end;
+  gap: 20px;
+}
+
+.qoute-section p {
+  width: 85%;
+  font-size: 40px;
+}
