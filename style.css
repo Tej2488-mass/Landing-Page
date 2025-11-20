@@ -30,12 +30,19 @@ body {
   align-items: center;
   margin-bottom: 40px;
 }
+.hero-section .navagation #logo {
+  font-size: 24px;
+  font-weight: 900;
+  color: #f9faf8;
+}
 .hero-section .navagation ul {
   list-style: none;
   display: flex;
   gap: 20px;
 }
 .hero-section .navagation ul li {
+  font-size: 18px;
+  color: #e5e7eb;
   cursor: pointer;
 }
 .hero-section .hero {
@@ -51,20 +58,22 @@ body {
 }
 .hero-section .hero .left h1 {
   width: 400px;
+  font-weight: 900;
+  color: #f9faf8;
   font-size: 48px;
   margin-bottom: 10px;
 }
 .hero-section .hero .left p {
   width: 450px;
   font-size: 18px;
-  color: #d1d5db;
+  color: #e5e7eb;
   margin-bottom: 5 px;
 }
 .hero-section .hero .left button {
   padding: 5px 15px;
   font-size: 16px;
-  background-color: #3b82f6;
-  color: white;
+  background-color: #f0f0f0;
+  color: #3882f6;
   border: none;
   border-radius: 5px;
   cursor: pointer;
@@ -91,6 +100,8 @@ body {
 }
 .features-section h2 {
   font-size: 36px;
+  color: #1f2937;
+  font-weight: 900;
   margin-bottom: 20px;
 }
 .features-section .features {
@@ -116,7 +127,7 @@ body {
 .qoute-section {
   width: 100%;
   color: black;
-  background-color: gray;
+  background-color: #e5e7eb;
   padding: 50px 100px 50px 0;
   display: flex;
   flex-direction: column;
@@ -127,6 +138,9 @@ body {
 
 .qoute-section p {
   width: 85%;
+  font-size: 36px;
+  font-weight: 300;
+  color: #1f2937;
   font-size: 40px;
 }
 
@@ -141,7 +155,7 @@ body {
 
 .cta-section .cta {
   width: 90%;
-  background-color: blue;
+  background-color: #3882f6;
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -157,6 +171,7 @@ body {
   border-radius: 5px;
   background: transparent;
   color: #f0f0f0;
+  cursor: pointer;
 }
 footer {
   height: 50px;
